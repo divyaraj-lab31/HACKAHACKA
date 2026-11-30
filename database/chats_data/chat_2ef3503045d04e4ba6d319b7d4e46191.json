@@ -1,0 +1,13 @@
+{
+  "session_id": "2ef35030-45d0-4e4b-a6d3-19b7d4e46191",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hello, introduce yourself briefly."
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    }
+  ]
+}

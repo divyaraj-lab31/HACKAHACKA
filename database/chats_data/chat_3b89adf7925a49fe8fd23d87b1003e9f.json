@@ -1,0 +1,45 @@
+{
+  "session_id": "3b89adf7-925a-49fe-8fd2-3d87b1003e9f",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hello Jarvis"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello. I see a selfie of two men. The man on the left has dark hair, a plaid shirt, and glasses. The man on the right has curly dark hair and a dark green shirt."
+    },
+    {
+      "role": "user",
+      "content": "Create a image of iron man"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm working on the image generation in the background. I'll open it for you when it's ready."
+    },
+    {
+      "role": "user",
+      "content": "Open youtube"
+    },
+    {
+      "role": "assistant",
+      "content": "I've opened YouTube for you."
+    },
+    {
+      "role": "user",
+      "content": "open spotify"
+    },
+    {
+      "role": "assistant",
+      "content": "I've opened Spotify for you."
+    },
+    {
+      "role": "user",
+      "content": "Open whatsapp"
+    },
+    {
+      "role": "assistant",
+      "content": "I've opened WhatsApp for you."
+    }
+  ]
+}

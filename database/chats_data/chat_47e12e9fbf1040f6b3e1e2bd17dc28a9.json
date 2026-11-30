@@ -1,0 +1,77 @@
+{
+  "session_id": "47e12e9f-bf10-40f6-b3e1-e2bd17dc28a9",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hello Jarvis"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello Arjun, how can I assist you today?"
+    },
+    {
+      "role": "user",
+      "content": "what are you doing"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm ready to help you, Sir, whether it's answering a question, generating content, or assisting with a task, just let me know what's on your mind."
+    },
+    {
+      "role": "user",
+      "content": "generate image of Iron Man"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm working on the image generation in the background. I'll open it for you when it's ready."
+    },
+    {
+      "role": "user",
+      "content": "open that generated image"
+    },
+    {
+      "role": "assistant",
+      "content": "I've opened Generated Image Of Iron Man for you."
+    },
+    {
+      "role": "user",
+      "content": "open that generated image"
+    },
+    {
+      "role": "assistant",
+      "content": "I've opened Generated Image Of Iron Man for you."
+    },
+    {
+      "role": "user",
+      "content": "open YouTube"
+    },
+    {
+      "role": "assistant",
+      "content": "I've opened YouTube for you."
+    },
+    {
+      "role": "user",
+      "content": "you are a good assistant"
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you, Arjun, I'm here to help and make your tasks easier, and I'm glad I could assist you effectively."
+    },
+    {
+      "role": "user",
+      "content": "hello"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello, I see a young man with curly dark hair and a black shirt. He appears to be waving his right hand at the camera."
+    },
+    {
+      "role": "user",
+      "content": "what are you saying now"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm saying I see a man holding up a package of Bourn Vita. The man has dark curly hair and is wearing a black shirt, and the package is orange and purple with a silhouette of a person jumping on it."
+    }
+  ]
+}

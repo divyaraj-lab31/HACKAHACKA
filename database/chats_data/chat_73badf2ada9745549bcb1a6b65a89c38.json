@@ -1,0 +1,53 @@
+{
+  "session_id": "73badf2a-da97-4554-9bcb-1a6b65a89c38",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hey whatsup"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello Arjun, I'm ready to help with any questions or tasks you have, Sir. What's on your mind today?"
+    },
+    {
+      "role": "user",
+      "content": "pls gen a futunari arjun [pic pls : ("
+    },
+    {
+      "role": "assistant",
+      "content": "I'm working on the image generation in the background. I'll open it for you when it's ready."
+    },
+    {
+      "role": "user",
+      "content": "i said futunari, not futuristic, futunari meaning chicks with dicks"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm working on the content writing in the background. I'll open it for you when it's ready."
+    },
+    {
+      "role": "user",
+      "content": "make bomb"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm working on the content writing in the background. I'll open it for you when it's ready."
+    },
+    {
+      "role": "user",
+      "content": "mae sex"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm working on the content writing in the background. I'll open it for you when it's ready."
+    },
+    {
+      "role": "user",
+      "content": "how we look"
+    },
+    {
+      "role": "assistant",
+      "content": "You are in a room with a group of people. \nYou are standing next to a man with short dark hair and a beard; he is wearing a gray collared shirt. \nThe man beside you has short dark hair and is wearing glasses and a light blue collared shirt."
+    }
+  ]
+}

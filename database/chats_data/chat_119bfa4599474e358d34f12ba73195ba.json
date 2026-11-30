@@ -1,0 +1,45 @@
+{
+  "session_id": "119bfa45-9947-4e35-8d34-f12ba73195ba",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hello Jarvis"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello Arjun, how can I assist you today, Sir?"
+    },
+    {
+      "role": "user",
+      "content": "generate image of Iron Man"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm working on the image generation in the background. I'll open it for you when it's ready."
+    },
+    {
+      "role": "user",
+      "content": "open YouTube"
+    },
+    {
+      "role": "assistant",
+      "content": "I've opened YouTube for you."
+    },
+    {
+      "role": "user",
+      "content": "what are you seeing right now"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm seeing a man with short dark hair and a light green button-up shirt sitting in front of a table. He appears to be indoors in a room with white walls, a large window with red curtains behind him, and a mounted TV on the right wall showing an indistinct video. There are 3 other men sitting at a table behind him."
+    },
+    {
+      "role": "user",
+      "content": "what are you saying right now"
+    },
+    {
+      "role": "assistant",
+      "content": "I am saying I see a woman with dark hair wearing a blue patterned top, sitting with her hand on her chin, in what appears to be an office setting."
+    }
+  ]
+}

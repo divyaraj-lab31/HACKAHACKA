@@ -1,0 +1,21 @@
+{
+  "session_id": "9251958a-3573-4be3-bd8a-f49b7c1e988f",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hello Jarvis"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello Arjun, how can I assist you today, Sir?"
+    },
+    {
+      "role": "user",
+      "content": "generator image of cat"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm working on the image generation in the background. I'll open it for you when it's ready."
+    }
+  ]
+}

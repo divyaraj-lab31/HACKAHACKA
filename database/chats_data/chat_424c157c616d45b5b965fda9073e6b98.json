@@ -1,0 +1,13 @@
+{
+  "session_id": "424c157c-616d-45b5-b965-fda9073e6b98",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Open Spotify"
+    },
+    {
+      "role": "assistant",
+      "content": "I've opened Spotify for you."
+    }
+  ]
+}

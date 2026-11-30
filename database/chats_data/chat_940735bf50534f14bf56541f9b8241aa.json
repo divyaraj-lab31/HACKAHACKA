@@ -1,0 +1,13 @@
+{
+  "session_id": "940735bf-5053-4f14-bf56-541f9b8241aa",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hello Atlas!"
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    }
+  ]
+}
